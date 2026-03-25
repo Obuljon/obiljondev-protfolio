@@ -1,0 +1,9 @@
+{
+  "list": [
+    { "url": "/home", "name": "Home" },
+    { "url": "/skills", "name": "Skills" },
+    { "url": "/about", "name": "About" },
+    { "url": "/projects", "name": "Projects" },
+    { "url": "/contact", "name": "Contact" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "list": [
+    { "url": "/home", "name": "Главная" },
+    { "url": "/skills", "name": "Навыки" },
+    { "url": "/about", "name": "Обо мне" },
+    { "url": "/projects", "name": "Проекты" },
+    { "url": "/contact", "name": "Контакты" }
+  ]
+}

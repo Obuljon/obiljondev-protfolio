@@ -1,0 +1,14 @@
+{
+  "person": {
+    "fname": "Obiljon",
+    "lname": "Rakhimov",
+    "job": "full stack developer",
+    "location": "Khorazm Region in northwestern Uzbekistan"
+  },
+  "content": {
+    "ferstcontent": "Hello, I'm ",
+    "how": "Product",
+    "ftext": "I build fast, reliable, and scalable web applications using modern technologies.",
+    "ltext": "I seamlessly integrate frontend and backend to create efficient and user-friendly systems."
+  }
+}

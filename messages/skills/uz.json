@@ -1,0 +1,58 @@
+{
+  "title": "Texnik ko‘nikmalar",
+  "ftext": "Zamonaviy dasturlash texnologiyalari bo‘yicha keng qamrovli tajribaga egaman, ayniqsa kengaytiriladigan web ilovalar va DevOps amaliyotlariga e’tibor qarataman.",
+
+  "list": [
+    {
+      "title": "Programming Languages",
+      "list": [
+        "javascript",
+        "typescript",
+        "rust",
+        "html",
+        "css",
+        "pug",
+        "sass",
+        "scss"
+      ]
+    },
+    {
+      "title": "DevOps & Tools",
+      "list": ["Git", "GitHub", "Docker", "Nginx", "Linux (Ubuntu)", "figma"]
+    },
+    {
+      "title": "Libraries & Frameworks",
+      "list": [
+        "React.js",
+        "Next.js",
+        "Sockect.io",
+        "Shadcn UI",
+        "Tailwind CSS",
+        "Zod",
+        "TanStack Router",
+        "Custom Hooks",
+        "Vite",
+        "Chart.js",
+        "Gulp",
+        "Webpack",
+        "Node.js",
+        "Express.js",
+        "NestJS",
+        "Rust (Actix-web)"
+      ]
+    },
+    {
+      "title": "Databases",
+      "list": ["MongoDB", "MySQL", "PostgreSQL", "Redis"]
+    },
+    {
+      "title": "Other",
+      "list": [
+        "RESTful APIs",
+        "NATS Messaging",
+        "Microservices Architecture",
+        "Telegram Bot API"
+      ]
+    }
+  ]
+}

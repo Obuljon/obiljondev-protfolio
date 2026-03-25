@@ -1,0 +1,9 @@
+{
+  "list": [
+    { "url": "/home", "name": "Bosh sahifa" },
+    { "url": "/skills", "name": "Ko'nikmalar" },
+    { "url": "/about", "name": "Men haqimda" },
+    { "url": "/projects", "name": "Loyihalar" },
+    { "url": "/contact", "name": "Contact" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "person": {
+    "fname": "Obiljon",
+    "lname": "Rahimov",
+    "job": "full stack developer",
+    "location": "O'zbekiston Xorazmdan"
+  },
+  "content": {
+    "ferstcontent": "Assalom, men ",
+    "how": "Mahsulot",
+    "ftext": "Men zamonaviy web texnologiyalar yordamida tez, ishonchli va kengaytiriladigan ilovalar yarataman.",
+    "ltext": "Frontend va backend’ni mukammal uyg‘unlashtirib, foydalanuvchi uchun qulay va samarali tizimlar ishlab chiqaman."
+  }
+}
