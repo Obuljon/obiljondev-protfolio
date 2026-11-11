@@ -1,11 +1,11 @@
 import type { JSX } from "react";
 import type { Metadata } from "next";
 import { Contact } from "@/components/Contact";
+import { getPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Obiljon Portfolio",
-  description: "FullStack Developer Portfolio",
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  return getPageMetadata((await params).locale, "contact");
+}
 
 export default function Page(): JSX.Element {
   return (

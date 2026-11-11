@@ -59,12 +59,15 @@ export function Hero() {
 
             {/* Main Heading */}
             <div className="space-y-6">
+              <p className="text-lg text-muted-foreground">{ferstcontent}</p>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl tracking-tight">
-                <span className="block">{ferstcontent}</span>
                 <span className="block bg-gradient-to-r from-primary via-primary to-primary/70 bg-clip-text text-transparent">
-                  {`${fname} ${job}`}
+                  {`${fname} ${lname} — ${job}`}
                 </span>
               </h1>
+              <p className="text-sm font-medium tracking-wide text-primary">
+                Obiljon Dev
+              </p>
 
               <div className="space-y-4">
                 <p className="text-xl sm:text-2xl text-muted-foreground max-w-lg">
@@ -157,7 +160,7 @@ export function Hero() {
                 <div className="relative w-80 h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden bg-gradient-to-br from-primary/10 to-secondary/10 backdrop-blur-sm border-4 border-background/50 shadow-2xl">
                   <ImageWithFallback
                     src="/photo_2023-12-01_01-04-19.jpg"
-                    alt="John Developer - Senior Software Engineer"
+                    alt="Obiljon Rakhimov, FullStack Developer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
 
